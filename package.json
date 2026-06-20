@@ -27,7 +27,7 @@
     "@nuxtjs/seo": "^2.2.0",
     "@vueuse/core": "12.8.2",
     "@vueuse/nuxt": "12.8.2",
-    "nuxt": "3.16.1",
+    "nuxt": "3.21.7",
     "nuxt-og-image": "^5.0.5",
     "resend": "4.1.2",
     "sitemap": "8.0.0",
